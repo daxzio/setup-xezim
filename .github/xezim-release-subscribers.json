@@ -2,5 +2,9 @@
   {
     "repo": "daxzio/cocotbext-xif",
     "event_type": "xezim-release"
+  },
+  {
+    "repo": "daxzio/PeakRDL-etana",
+    "event_type": "xezim-release"
   }
 ]

@@ -45,6 +45,11 @@ When [daxzio/xezim-package](https://github.com/daxzio/xezim-package) publishes a
 
    If either secret is missing, the corresponding step is skipped (`continue-on-error` on the package side; fan-out exits 0 with a log on the hub).
 
-## Current subscriber
+## Subscribers
 
-[daxzio/cocotbext-xif](https://github.com/daxzio/cocotbext-xif) is the first entry in [`.github/xezim-release-subscribers.json`](.github/xezim-release-subscribers.json). `test_xif_xezim.yml` runs on `repository_dispatch` type `xezim-release` (and still on push, pull request, and the weekly schedule). PeakRDL-etana will be added the same way once this path is proven.
+[`.github/xezim-release-subscribers.json`](.github/xezim-release-subscribers.json) lists:
+
+- [daxzio/cocotbext-xif](https://github.com/daxzio/cocotbext-xif) — `test_xif_xezim.yml`
+- [daxzio/PeakRDL-etana](https://github.com/daxzio/PeakRDL-etana) — `test_etana_xezim.yml` and `test_regblock_xezim.yml`
+
+Each of those workflows runs on `repository_dispatch` type `xezim-release`. `SUBSCRIBER_DISPATCH` needs Contents write on every repo in the list.
